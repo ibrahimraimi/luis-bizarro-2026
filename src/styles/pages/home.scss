@@ -1,0 +1,12 @@
+@use './header' as *;
+@use './about' as *;
+@use './projects' as *;
+
+.home {
+  width: 100%;
+  
+  &__wrapper {
+    position: relative;
+    z-index: 1;
+  }
+}
