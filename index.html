@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimal-ui" />
+
+    <title>Luis Bizarro - Creative Technologist</title>
+    <meta name="description" content="Creative Technologist with focus on real-time 3D experiences using WebGL. Awwwards Independent of The Year 2021." />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Luis Bizarro - Creative Technologist" />
+    <meta property="og:description" content="Creative Technologist with focus on real-time 3D experiences using WebGL. Awwwards Independent of The Year 2021." />
+    <meta property="og:image" content="https://bizar.ro/shared/share.jpg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Luis Bizarro - Creative Technologist" />
+    <meta name="twitter:description" content="Creative Technologist with focus on real-time 3D experiences using WebGL. Awwwards Independent of The Year 2021." />
+    <meta name="twitter:image" content="https://bizar.ro/shared/share.jpg" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/shared/favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/shared/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/shared/favicon/favicon-16x16.png" />
+
+    <meta name="theme-color" content="#000000" />
+  </head>
+  <body>
+    <div class="app" id="content" data-template="home">
+      <div class="home">
+        <div class="home__wrapper">
+          <!-- Navigation and About will be injected/ported here -->
+          <load src="src/views/header.html" />
+          <load src="src/views/about.html" />
+
+          <section class="projects">
+            <load src="src/views/projects/apple-vision-pro.html" />
+            <load src="src/views/projects/apple-3d-viewers.html" />
+            <load src="src/views/projects/xbox-museum.html" />
+            <load src="src/views/projects/tarot-with-youtube.html" />
+            <load src="src/views/projects/adventure-time-distant-lands.html" />
+            <load src="src/views/projects/trolli-deliciously-dark-escape.html" />
+            <load src="src/views/projects/webgl-portfolios.html" />
+            <load src="src/views/projects/webgl-typography.html" />
+          </section>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
